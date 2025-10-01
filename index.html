@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sabores do México</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🌮 Sabores do México</h1>
+    <nav>
+      <ul>
+        <li><a href="#menu">Cardápio</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <h2>Autêntica Comida Mexicana</h2>
+    <p>Experimente os sabores picantes e tradicionais direto do México!</p>
+    <button onclick="alertaReserva()">Reserve sua mesa</button>
+  </section>
+
+  <section id="menu">
+    <details class="cardapio">
+    <summary><h2>Nosso Cardápio</h2></summary>
+    <div class="prato">
+      <img src="imagens/tacos.jpg" alt="Taco">
+      <h3>Tacos</h3>
+      <p>Deliciosos tacos recheados com carne, queijo e vegetais frescos.</p>
+    </div>
+    <div class="prato">
+      <img src="imagens/burrito.jpg" alt="Burrito">
+      <h3>Burritos</h3>
+      <p>Grandes e suculentos burritos enrolados com muito sabor.</p>
+    </div>
+  </details>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre Nós</h2>
+    <p>Somos apaixonados por trazer o verdadeiro sabor mexicano ao Brasil. Ingredientes frescos, receitas tradicionais e muito amor em cada prato.</p>
+  </section>
+
+  <section id="contato">
+    <h2>Fale Conosco</h2>
+    <form onsubmit="enviarFormulario(event)">
+      <input type="text" placeholder="Seu nome" required />
+      <input type="email" placeholder="Seu e-mail" required />
+      <textarea placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Sabores do México. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
